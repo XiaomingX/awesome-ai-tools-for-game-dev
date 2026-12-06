@@ -32,10 +32,11 @@
 * [Leonardo AI](https://app.leonardo.ai/)：专注于游戏资源，提供特有的“透明背景”生成功能和 3D 纹理模式，支持训练私有模型（需注册，免费/付费）。
 * [Stable Diffusion (WebUI / ComfyUI)](https://github.com/AUTOMATIC1111/stable-diffusion-webui)：**最强控制力**。配合 **ControlNet** 使用，可以精确控制角色的姿势、画面构图，是生产管线中不可或缺的工具（开源，免费，需本地显卡）。
 * [Flux.1](https://flux1.ai/)：目前开源界最强的文生图模型，文字渲染能力极强，画面质感逼近 Midjourney（开源/付费）。
+* [FrameSprite](https://www.framesprite.com/)：专为 2D 游戏打造的 AI 精灵序列帧动画与透明图集生成工具，支持从单张角色图生成走/跑/待机/攻击循环动画及 Unity/Godot/Cocos 导出，并提供免费在线 Sprite Sheet 与 Tilemap 工具（需注册，免费/付费）。
 
 ---
 
-## 代码与开发助手 👩‍💻🚀
+## 代码与开发助手 👩💻🚀
 
 ➡️ 用于**编写代码、调试 Shader 或重构脚本**。
 
