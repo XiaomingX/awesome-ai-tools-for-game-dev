@@ -10,6 +10,7 @@
 * [Scenario.com](https://www.scenario.com/)：保持推荐。支持训练自定义风格（LoRA），批量生成风格统一的 2D/3D 游戏素材，是保持游戏美术风格一致性的利器（需注册，免费/付费）。
 * [PrometheanAI](https://www.prometheanai.com/)：通过自然语言描述填充和构建大型 3D 虚拟环境，能够与 Unreal/Unity 深度集成（需注册，免费/付费）。
 * [Ready Player Me](https://readyplayer.me/)：快速生成并集成跨平台游戏角色（Avatar），支持导入 Unity/Unreal 等多种引擎（需注册，免费）。
+* [Mint Modeler](https://mint.gg/)：支持通过文本或参考图生成与修改静态 3D 模型并导出 GLB，同时提供远程 MCP 服务（`https://mcp.mint.gg/mcp`）、开发者 API 以及免登录 CC0 免费 3D 模型库（生成需注册并使用 Mint Credits）。
 
 ---
 
